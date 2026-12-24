@@ -1,6 +1,6 @@
 {
   "name": "vibe-researcher",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "A skill that teaches AI agents to read links with all comments and to research at three levels.",
   "type": "module",

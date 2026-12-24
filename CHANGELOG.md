@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1
+
+- Names the new sister skill Vibe Marketing and says what it does.
+
 ## 1.0.0
 
 - One short map and four topic files: opening a link with its comments, finding sources, weighing what people say, writing the result.

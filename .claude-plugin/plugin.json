@@ -1,7 +1,7 @@
 {
   "name": "vibe-researcher",
   "displayName": "Vibe Researcher",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Read any link with its comments and research at three levels, with tested routes, their prices and a script that says what is missing.",
   "author": {
     "name": "Rishabh Chauhan",
