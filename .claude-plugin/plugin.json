@@ -1,0 +1,14 @@
+{
+  "name": "vibe-researcher",
+  "displayName": "Vibe Researcher",
+  "version": "1.0.0",
+  "description": "Read any link with its comments and research at three levels, with tested routes, their prices and a script that says what is missing.",
+  "author": {
+    "name": "Rishabh Chauhan",
+    "url": "https://github.com/imrishabhchauhan"
+  },
+  "homepage": "https://github.com/imrishabhchauhan/vibe-researcher",
+  "repository": "https://github.com/imrishabhchauhan/vibe-researcher",
+  "license": "MIT",
+  "keywords": ["research", "social-media", "web-reading", "comments"]
+}

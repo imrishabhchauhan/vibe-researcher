@@ -1,0 +1,14 @@
+{
+  "name": "vibe-researcher",
+  "description": "Read any link with its comments and research at three levels, with tested routes, their prices and a script that says what is missing.",
+  "owner": {
+    "name": "Rishabh Chauhan"
+  },
+  "plugins": [
+    {
+      "name": "vibe-researcher",
+      "source": "./",
+      "description": "Read any link with its comments and research at three levels, with tested routes, their prices and a script that says what is missing."
+    }
+  ]
+}
