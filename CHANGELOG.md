@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2
+
+- `research.mjs` also works when the skill is opened through a linked folder, as Claude Code does. Before, it printed nothing and ended without an error.
+
 ## 1.0.1
 
 - Names the new sister skill Vibe Marketing and says what it does.

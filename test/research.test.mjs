@@ -1,10 +1,11 @@
 import assert from 'node:assert/strict';
-import { mkdtempSync, rmSync, writeFileSync } from 'node:fs';
+import { spawnSync } from 'node:child_process';
+import { mkdtempSync, rmSync, symlinkSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { after, test } from 'node:test';
 import { collect, forumPosts, giftWords, isWall, isoDate, line, outliers, unique } from '../skills/vibe-researcher/scripts/research.mjs';
-import { run } from './helpers/run.mjs';
+import { run, scripts } from './helpers/run.mjs';
 
 const work = mkdtempSync(join(tmpdir(), 'research-'));
 after(() => rmSync(work, { recursive: true, force: true }));
@@ -159,4 +160,15 @@ test('a private address is never sent to another service', async () => {
     assert.equal(code, 2);
     assert.match(stdout, /private address/);
   }
+});
+
+// Claude Code opens a skill through a linked folder. The script then ran, printed nothing and ended with 0.
+test('research.mjs works through a linked folder', () => {
+  const link = join(work, 'linked-research.mjs');
+  symlinkSync(scripts, link, 'junction');
+  const { status, stdout, stderr } = spawnSync(process.execPath, [join(link, 'research.mjs'), 'read', join(work, 'no-such-file')], {
+    encoding: 'utf8',
+  });
+  assert.equal(status, 2);
+  assert.match(stdout + stderr, /no-such-file/);
 });
